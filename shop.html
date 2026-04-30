@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acomkart Navbar</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        /* navbar css start  */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        .header {
+            background: #f8f9fa;
+            padding: 10px 20px;
+        }
+
+        /* Logo */
+        .logo {
+            font-weight: bold;
+            font-size: 24px;
+        }
+
+        .logo span {
+            font-size: 12px;
+            display: block;
+        }
+
+        /* Category Button */
+        .category-btn {
+            background: #e53935;
+            color: #fff;
+            border-radius: 6px;
+            padding: 10px 15px;
+            border: none;
+        }
+
+        /* Search Box */
+        .search-box {
+            border-radius: 30px;
+            overflow: hidden;
+            border: 1px solid #ccc;
+        }
+
+        .search-box input {
+            border: none;
+            padding: 10px;
+        }
+
+        .search-box button {
+            border: none;
+            background: white;
+            padding: 10px 15px;
+        }
+
+        /* Whatsapp Button */
+        .whatsapp-btn {
+            background: #e53935;
+            color: #fff;
+            border-radius: 20px;
+            padding: 8px 15px;
+            border: none;
+        }
+
+        /* Icons */
+        .icon {
+            font-size: 20px;
+            margin-left: 15px;
+            position: relative;
+        }
+
+        .badge-custom {
+            position: absolute;
+            top: -5px;
+            right: -8px;
+            background: red;
+            color: white;
+            font-size: 10px;
+            border-radius: 50%;
+            padding: 3px 6px;
+        }
+
+        /* navbar end  */
+
+        /* product start  */
+        body {
+            background: #f5f5f5;
+        }
+
+        .product-section {
+            padding: 40px 0;
+            background: #fff;
+        }
+
+        .section-title {
+            text-align: center;
+            font-weight: 600;
+            margin-bottom: 30px;
+        }
+
+        .product-card {
+            border: 1px solid #eee;
+            padding: 15px;
+            text-align: center;
+            transition: 0.3s;
+            height: 100%;
+            background: #fff;
+        }
+
+        .product-card:hover {
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-img {
+            height: 150px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+
+        .category {
+            font-size: 12px;
+            color: gray;
+            text-transform: uppercase;
+        }
+
+        .product-title {
+            font-size: 14px;
+            font-weight: 500;
+            margin: 8px 0;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+            margin-right: 5px;
+        }
+
+        .new-price {
+            font-weight: bold;
+            color: #000;
+        }
+
+        /* product end  */
+        /* footer start */
+
+        .footer-section {
+            background: #000;
+            position: relative;
+            background-image: url('https://www.transparenttextures.com/patterns/leaf.png');
+            /* similar pattern */
+            background-size: cover;
+        }
+
+        .footer-title {
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .footer-section a {
+            color: #fff;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .footer-section a:hover {
+            color: #ccc;
+        }
+
+        .play-btn {
+            max-width: 150px;
+            margin-top: 10px;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid #444;
+            padding-top: 15px;
+            font-size: 14px;
+        }
+
+        /* Scroll to top button */
+        .scroll-top {
+            position: absolute;
+            right: 20px;
+            bottom: 20px;
+            background: #fff;
+            color: #000;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        .offcanvas-end {
+            width: 350px;
+        }
+
+        /* Tabs */
+        .tabs {
+            display: flex;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .tabs div {
+            flex: 1;
+            text-align: center;
+            padding: 10px;
+            cursor: pointer;
+            color: #999;
+        }
+
+        .tabs .active {
+            color: #000;
+            border-bottom: 2px solid #000;
+        }
+
+        .btn-black {
+            background: #000;
+            color: #fff;
+            width: 100%;
+        }
+
+
+
+
+
+
+
+
+
+
+
+        /* footer end  */
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container d-flex justify-content-between flex-wrap">
+            <div>
+                ✔ Free Exchange | ✔ 24 hour Delivery | ✔ Premium Items
+            </div>
+            <div>
+                Offers | Track your order
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <div class="header d-flex align-items-center justify-content-between">
+
+        <!-- Logo -->
+        <div class="logo">
+            acomkart
+            <span>Online Stationery Platform</span>
+        </div>
+
+        <!-- Category Button -->
+        <div class="dropdown">
+      <button class="category-btn d-flex align-items-center" type="button" data-bs-toggle="dropdown"
+        aria-expanded="false">
+        ⬛ All Categories
+      </button>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Home</a></li>
+        <li><a class="dropdown-item" href="shop.html">Shop</a></li>
+        <li><a class="dropdown-item" href="/offer.html">Offers</a></li>
+        <li><a class="dropdown-item" href="/aboutus.html">About Us</a></li>
+        <li><a class="dropdown-item" href="/track.html">Track your order</a></li>
+      </ul>
+    </div>
+
+        <!-- Search -->
+        <div class="search-box d-flex align-items-center w-50">
+            <input type="text" class="form-control" placeholder="Search 🔥 School Dresses">
+            <button>🔍</button>
+        </div>
+
+        <!-- Right Section -->
+        <div class="d-flex align-items-center">
+
+            <div class="me-3 text-end">
+                <button class="whatsapp-btn">Whatsapp : 9771775250</button>
+            </div>
+
+            <div data-bs-toggle="modal" data-bs-target="#login" class="icon" style="cursor: pointer">👤</div>
+
+            <div class="icon">
+                🛍
+                <span class="badge-custom">0</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- navbar end  -->
+
+
+
+    <!-- SINGLE OFFCANVAS -->
+    <h1 style="text-align: center; font-weight: 600;">SHOP</h1>
+    <hr>
+
+    <!--product start-->
+
+    <div class="container product-section">
+
+        <div class="row g-3">
+
+            <!-- Product 1 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 1.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Linc 0.6 mm Glyer Smooth Ball Pen Card Pack | Blue</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹100.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 2.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Highlighter – Textliner Pen Set - Pack of 5</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹125.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 3.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Geometry Rounder Compass for School</div>
+                    <div>
+                        <span class="old-price">₹99.00</span>
+                        <span class="new-price">₹39.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 4.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Protector 360 Degree with 25 Circles Stencil</div>
+                    <div>
+                        <span class="old-price">₹99.00</span>
+                        <span class="new-price">₹49.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 5.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Permanent marker Combo (4 + 4)</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹169.00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- product 6  -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 6.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Refillable Permanent Bold Marker – Black – Box of 10</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹149.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- second product row start -->
+        <div class="row g-3">
+            <!-- Product 7 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 7.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Black Board Slate for Kids and Children Educational| 20 x 25 Cms</div>
+                    <div>
+                        <span class="old-price">₹99.00</span>
+                        <span class="new-price">₹49.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 8.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Black Board Wooden Duster Whiteboard Eraser for Erasing White Board
+                        Marker or Chalk
+                        Board Writing (Pack of 4)</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹149.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 9.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Non Toxic COLOUR Chalks, 50 pcs, Smooth & Dustless</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹149.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 10 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 10.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Cello Tape 1 Inch (24 mmX65 m, Transparent) -Set of 3</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹169.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 11 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 11.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">BRITE 5 PEN BAG – PACK OF 2 | GREEN I Lightweight Ball Pen With
+                        Comfortable Grip
+                        for Extra Smooth Writing I</div>
+                    <div>
+                        <span class="old-price">₹99.00</span>
+                        <span class="new-price">₹66.00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- product 12  -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 12.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">0.7 mm Ball Pen Blister Pack | Black Body | Black Ink | Set of 10 Pens
+                    </div>
+                    <div>
+                        <span class="old-price">₹149.00</span>
+                        <span class="new-price">₹99.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- second product row end  -->
+
+        <!-- third product row start -->
+        <div class="row g-3">
+            <!-- Product 13 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 13.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Stapler No 10 with 4 Packet Stapler Pin</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹169.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 14 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 14.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Transparent Decorative Push Pins for Notice Boards, Soft Boards, Display
+                        Boards for
+                        Office, Home, School & Shop (100 Pins)</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹149.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 15 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 15.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">100 Pieces Multicolor Push Pins/Thumb/Tracks Pins & Gem Pins for Notice
+                        Boards
+                    </div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹139.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 16 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 16.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">30Cm Pack of 2 Plastic Ruler/Scale for Multi Purpose</div>
+                    <div>
+                        <span class="old-price">₹99.00</span>
+                        <span class="new-price">₹69.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 17 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 17.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">1.0 mm Multicolor Glitter Gel Pen | Multicolor Ink, Set Of 10 Pcs</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹99.00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- product 18  -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 18.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Colourful Rubber Bands (50gm) Multicolour</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹79.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- third product row end  -->
+
+        <!-- fourth product row start -->
+        <div class="row g-3">
+            <!-- Product 19 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 19.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Notebook for Students | Pack of 6 | Regular Size</div>
+                    <div>
+                        <span class="old-price">₹299.00</span>
+                        <span class="new-price">₹249.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 20 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 20.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Masking Tape – 20 Meter Length- 2 Rolls</div>
+                    <div>
+                        <span class="old-price">₹99.00</span>
+                        <span class="new-price">₹59.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 21 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 21.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Double Sided Self Adhesive Tape</div>
+                    <div>
+                        <span class="old-price">₹99.00</span>
+                        <span class="new-price">₹49.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 22 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 22.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Multipurpose Scissors</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹119.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 23 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 23.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Writing Pad (355×240 mm)</div>
+                    <div>
+                        <span class="old-price">₹299.00</span>
+                        <span class="new-price">₹159.00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- product 24 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 24.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">India and World Political Map – | Size – 70×100cm | India Map | World Map
+                    </div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹139.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- fourth product row end  -->
+
+        <!-- five product row start -->
+        <div class="row g-3">
+            <!-- Product 25 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 25.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">CD/DVD/OHP Marker – Pack of 10, Black Colour</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹99.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 26 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 26.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Wooden Exam Board Exam Pad</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹99.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 27 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 27.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">JK Copier Paper – A4, 75 GSM, 500 Sheets</div>
+                    <div>
+                        <span class="old-price">₹299.00</span>
+                        <span class="new-price">₹249.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 28 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 28.webp" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">32 mm Black Medium Size Paper Clips</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹129.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 29 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 29.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Stamp Pad, Small (Violet)</div>
+                    <div>
+                        <span class="old-price">₹99.00</span>
+                        <span class="new-price">₹49.00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- product 30 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 30.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">WHITE Chalks, 144 pcs, Smooth & Clean Writing</div>
+                    <div>
+                        <span class="old-price">₹149.00</span>
+                        <span class="new-price">₹139.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- five product row end  -->
+
+        <!-- six product row start -->
+        <div class="row g-3">
+            <!-- Product 31 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 31.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Roller Scales Transparency (30 Cm | 12Inch) 54% off</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹99.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 32 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 32.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Punching Machine Small with Stapler + Stapler Pin</div>
+                    <div>
+                        <span class="old-price">₹399.00</span>
+                        <span class="new-price">₹249.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 33 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 33.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">WHITE BOARD MARKER INK BLACK (SET OF 6) WITH 2 MARKER</div>
+                    <div>
+                        <span class="old-price">₹399.00</span>
+                        <span class="new-price">₹260.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 34 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 34.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">MEDIUM size World Globe with size 8.4-inch height and 5.6-inch base 2.8
+                        inch
+                        diameter
+                        Brand:</div>
+                    <div>
+                        <span class="old-price">₹499.00</span>
+                        <span class="new-price">₹379.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 35 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 35.webp" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Classmate Geometry Box</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹139.00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- product 36 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 36.webp" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Classmate Short Size Notebook – 140 Pages | Single Line | 24.0cm x 18.0cm
+                        | Pack of
+                        4 Notebooks</div>
+                    <div>
+                        <span class="old-price">₹199.00</span>
+                        <span class="new-price">₹140.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- six product row end  -->
+
+        <!-- seven product row start -->
+        <div class="row g-3">
+            <!-- Product 37 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 37.jpg" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Geometry Box – Mathematical DrawingUr</div>
+                    <div>
+                        <span class="old-price">₹159.00</span>
+                        <span class="new-price">₹101.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 38 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 38.webp" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">24 Shades Super Soft Color Pencils</div>
+                    <div>
+                        <span class="old-price">₹399.00</span>
+                        <span class="new-price">₹220.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 39 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 39.webp" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Aqua 24 Shades Watercolour Sketch Pen Set</div>
+                    <div>
+                        <span class="old-price">₹129.00</span>
+                        <span class="new-price">₹90.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 40 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 40.webp" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Graphite Pencil set | Set of 5 (2B, 4B, 6B, 8B, 10B:</div>
+                    <div>
+                        <span class="old-price">₹299.00</span>
+                        <span class="new-price">₹119.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 41 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 41.png" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Casio Scientific Calculator-Fx-100MS</div>
+                    <div>
+                        <span class="old-price">₹1399.00</span>
+                        <span class="new-price">₹1099.00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- product 42 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 42.jpg" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">JK Easy Copier Paper | A4 Size | 70 GSM | 500 Sheets |</div>
+                    <div>
+                        <span class="old-price">₹389.00</span>
+                        <span class="new-price">₹346.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- seven product row end  -->
+
+        <!-- eight product row start -->
+        <div class="row g-3">
+            <!-- Product 43 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 43.jpg" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Fevistik Glue Stick 25g, Pack of 3</div>
+                    <div>
+                        <span class="old-price">₹299.00</span>
+                        <span class="new-price">₹149.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 44 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 44.jpg" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">12-Digit Display Basic Calculator(Black)</div>
+                    <div>
+                        <span class="old-price">₹259.00</span>
+                        <span class="new-price">₹199.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 45 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 45.jpg" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Multi-Purpose Scissor</div>
+                    <div>
+                        <span class="old-price">₹99.00</span>
+                        <span class="new-price">₹78.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 46 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 46.jpg" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Kangaro Metal Stapler | Standard Stapler
+                        Brand:</div>
+                    <div>
+                        <span class="old-price">₹50.00</span>
+                        <span class="new-price">₹29.00</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 47 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 47.webp" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">Faber-Castell Classic Bold Textliner – Pack Of 2, Multicolor</div>
+                    <div>
+                        <span class="old-price">₹70.00</span>
+                        <span class="new-price">₹49.00</span>
+                    </div>
+                </div>
+            </div>
+            <!-- product 48 -->
+            <div class="col-md-2">
+                <div class="product-card">
+                    <img src="./image/pro 48.jpg" class="product-img">
+                    <div class="category">Stationary</div>
+                    <div class="product-title">The Smooth Correction Whitener Pen – 1 PCS, Multicolor Body</div>
+                    <div>
+                        <span class="old-price">₹50.00</span>
+                        <span class="new-price">₹25.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- eight product row end  -->
+    </div>
+
+    <!-- footer start  -->
+    <footer class="footer-section text-white">
+        <div class="container py-5">
+            <div class="row">
+
+                <!-- Column 1 -->
+                <div class="col-md-3">
+                    <h5 class="footer-title">All Policies</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Return & Exchange</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-md-3">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Offers</a></li>
+                        <li><a href="#">Track Order</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-md-3">
+                    <h5 class="footer-title">Download App</h5>
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                        alt="Google Play" class="img-fluid play-btn">
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-md-3">
+                    <h5 class="footer-title">Contact Us</h5>
+                    <p>Mail Us : acomkart@gmail.com</p>
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="text-center mt-4 footer-bottom">
+                <p class="mb-0">Copyright © 2026 acomkart.com</p>
+            </div>
+
+        </div>
+
+        <!-- Scroll Top Button -->
+        <button class="scroll-top" onclick="scrollToTop()">↑</button>
+
+    </footer>
+
+    <script>
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+
+    <!-- footer end  -->
+
+    <!-- LOGIN MODAL -->
+    <div class="modal fade" id="login" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                            <br>
+                            <a href="!#" data-bs-toggle="modal" data-bs-target="#register">Register</a>
+                        </div>
+                    </form>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Login</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- register modal  -->
+    <div class="modal fade" id="register" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+
+                    <form>
+                        <div class="mb-3">
+                            <div class="mb-3">
+                                <label for="exampleInputfullname1" class="form-label">full name</label>
+                                <input type="text" class="form-control" id="exampleInputfullname1">
+                            </div>
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+                    </form>
+
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-primary">Register</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
